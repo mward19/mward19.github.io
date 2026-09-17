@@ -3,6 +3,13 @@
   = Projects
 
   #article-link(
+    <projects-2026-debuggers-lab>,
+    "2026/debuggers-lab/imgs/thumb.png",
+    [Debuggers ACME Lab],
+    [today]
+  )
+
+  #article-link(
     <projects-2025-internship-3deo-processing-report>,
     "2025/internship-3deo-processing-report/imgs/thumb.png",
     [Internship with 3DEO---Processing Performance Report],
