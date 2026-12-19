@@ -5,7 +5,7 @@
   #article-link(
     <projects-2026-debuggers-lab>,
     "2026/debuggers-lab/imgs/thumb.png",
-    [Debuggers ACME Lab],
+    [Teaching Debuggers in the Age of AI],
     [today]
   )
 

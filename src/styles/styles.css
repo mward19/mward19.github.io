@@ -1,6 +1,6 @@
 /* Define primary site colors */
 :root {
-  --primary: #0db629;
+  --primary: #0d72b6;
   --primary-black: color-mix(in srgb, var(--primary) 25%, black);
   --primary-dark: color-mix(in srgb, var(--primary) 50%, black);
   --primary-light: color-mix(in srgb, var(--primary) 30%, white);

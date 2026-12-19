@@ -42,8 +42,8 @@
     )
 
     *Matthew M. Ward* \
-    Applied Mathematics student at Brigham Young University \
-    #small-text[_Interested in optimization, machine learning, computer vision, typesetting, etc. Learn more about me #link(<about-me>)[here]._]
+    Mathematics Master's student at Brigham Young University \
+    #small-text[_Interested in optimization, machine learning, computer vision, typesetting, music. Learn more about me #link(<about-me>)[here]._]
   ]
 
   #html.hr()
