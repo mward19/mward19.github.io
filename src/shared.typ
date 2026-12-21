@@ -1,4 +1,4 @@
-#let site-icon = html.img(alt: "Headshot of Matthew Ward", style: "height: 2.5rem; width: 2.5rem;", src: "/_assets/headshot-small.png")
+#let site-icon = html.img(style: "height: 2.5rem; width: 2.5rem;", src: "/_assets/headshot-small.png")
 
 // Utility functions
 
@@ -112,8 +112,9 @@
 #let top-nav-bar = [
   #html.nav(class: "top-nav-bar")[
     - #link(<home>)[#site-icon *Matthew Ward*]
+    - #link(<articles>)[Articles]
     - #link(<about-me>)[About]
-    - #link("/articles/")[Articles]
+    - #link(<resume>)[Resume]
   ]
 ]
 #let header = {

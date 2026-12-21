@@ -20,6 +20,9 @@
 #include "articles/2024/principal-component-pursuit/index.typ"
 #include "articles/2024/visualize-voxels/index.typ"
 
+// Resume
+#include "resume/index.typ"
+
 
 #site-page("index.html", tab-title: "Matthew Ward")[
   #metadata(none)

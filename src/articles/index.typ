@@ -2,6 +2,8 @@
 #site-page("articles/index.html", tab-title: "Articles")[
   = Articles
 
+  == 2026
+
   #article-link(
     <projects-2026-debuggers-lab>,
     "2026/debuggers-lab/imgs/thumb.png",
@@ -17,6 +19,8 @@
     [August 22, 2026],
     subtitle: [Motivations behind non-uniform sampling of training data in machine learning.]
   )
+
+  == 2025
 
   #article-link(
     <posts-2025-internship-3deo>,
@@ -64,6 +68,8 @@
     [Teaching Principal Component Pursuit in a computational physics class],
     [February 25, 2025]
   )
+
+  == 2024
 
   #article-link(
     <projects-2024-predicting-life-expectancy>,
