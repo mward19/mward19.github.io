@@ -56,10 +56,13 @@ nav.top-nav-bar {
   margin: 0 calc(-1 * var(--margin-right)) 0 calc(-1 * var(--margin-left));
   padding: 5px var(--margin-right) 5px var(--margin-left);
   font-family: 'Libertinus Serif';
+  overflow-x: auto;
+  white-space: nowrap;
 }
 
 nav.top-nav-bar ul {
   display: flex;
+  width: max-content;
   align-items: center;
   gap: 1rem;
   list-style: none;
@@ -87,6 +90,7 @@ nav.top-nav-bar * {
 
 nav.top-nav-bar li {
   display: block;
+  flex: none;
 }
 /* 
 main {
@@ -223,6 +227,6 @@ footer a:hover {
   :root {
     --margin-left: 1.5em;
     --margin-right: 1.5em;
-    --body-width: calc(100vw - var(--margin-left) - var(--margin-right))
+    --body-width: calc(100% - var(--margin-left) - var(--margin-right))
   }
 }
