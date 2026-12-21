@@ -50,24 +50,27 @@
 
   == Featured Work
   #article-link(
+    <projects-2026-debuggers-lab>,
+    "projects/2026/debuggers-lab/imgs/thumb.png",
+    [Teaching Debuggers in the Age of AI],
+    [December 21, 2026],
+    subtitle: [New curriculum for math majors about how to use Python debuggers.]
+  )
+
+  #article-link(
     <posts-2026-online-batch-selection>,
     "posts/2026/online-batch-selection/img/dataset-3-crop.png",
     [Online Batch Selection (and Gradient Descent) for the Uninitiated], 
-    [August 22, 2026]
+    [August 22, 2026],
+    subtitle: [Motivations behind non-uniform sampling of training data in machine learning.]
   )
 
   #article-link(
     <projects-2025-internship-3deo-pose-graph>,
     "projects/2025/internship-3deo-pose-graph/imgs/thumb.png",
     [Internship with 3DEO---Pose Graph Optimization],
-    [September 13, 2025]
-  )
-
-  #article-link(
-    <posts-2025-teaching-pcp>,
-    "posts/2025/teaching-pcp/imgs/thumb.png",
-    [Teaching Principal Component Pursuit in a computational physics class],
-    [February 25, 2025]
+    [September 13, 2025],
+    subtitle: [Stitching point clouds together using a web of pairwise transformation estimations.]
   )
 
   Read on in #link(<posts>)[Posts] and #link(<projects>)[Projects].
