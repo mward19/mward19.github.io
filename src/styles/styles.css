@@ -174,8 +174,9 @@ div.article-link a:hover {
 }
 
 .article-subtitle {
-  color: var(--text-light);
-  font-size: 1.1rem;
+  color: var(--text-dark);
+  font-style: italic;
+  font-size: 1.0rem;
 }
 
 .article-date {
