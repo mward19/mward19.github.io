@@ -1,6 +1,6 @@
 #import "../../../shared.typ": *
-#site-page("articles/2025/byu-acme-thoughts/index.html", tab-title: "Thoughts on BYU's ACME math program upon finishing core classes")[
-  #article-title([Thoughts on BYU's ACME math program upon finishing core classes], [April 28, 2025])
+#site-page("posts/2025/byu-acme-thoughts/index.html", tab-title: "Thoughts on BYU's ACME math program upon finishing core classes")[
+  #post-title([Thoughts on BYU's ACME math program upon finishing core classes], [April 28, 2025])
 
   #cover("imgs/cover.jpg")
 

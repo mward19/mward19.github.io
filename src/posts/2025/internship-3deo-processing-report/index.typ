@@ -1,10 +1,10 @@
 #import "../../../shared.typ": *
-#site-page("articles/2025/internship-3deo-processing-report/index.html", tab-title: "3DEO Processing Performance Report")[
-  #article-title([Internship with 3DEO---Processing Performance Report], [September 13, 2025])
+#site-page("posts/2025/internship-3deo-processing-report/index.html", tab-title: "3DEO Processing Performance Report")[
+  #post-title([Internship with 3DEO---Processing Performance Report], [September 13, 2025])
 
   #cover("imgs/cover.png", width: 75%)
 
-  See #link("/articles/2025/internship-3deo/")[3DEO internship overview] and slides from my internship presentation on #link("https://github.com/mward19/3deo-internship-presentation/tree/master")[GitHub].
+  See #link("/posts/2025/internship-3deo/")[3DEO internship overview] and slides from my internship presentation on #link("https://github.com/mward19/3deo-internship-presentation/tree/master")[GitHub].
 
   Also see example processing reports: #link("documents/processing_report_mapping.pdf")[Mapping Report], #link("documents/processing_report.pdf")[Single Tile Report]. (These are from the time of my internship presentation. Current reports contain further improvements)
   #html.hr()

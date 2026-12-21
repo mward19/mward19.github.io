@@ -4,21 +4,33 @@
 // About
 #include "about/about.typ"
 
-// Articles
-#include "articles/index.typ"
-#include "articles/2026/online-batch-selection/index.typ"
-#include "articles/2026/debuggers-lab/index.typ"
-#include "articles/2025/internship-3deo/index.typ"
-#include "articles/2025/internship-3deo-processing-report/index.typ"
-#include "articles/2025/internship-3deo-spot-modeling/index.typ"
-#include "articles/2025/internship-3deo-pose-graph/index.typ"
-#include "articles/2025/byu-acme-thoughts/index.typ"
-#include "articles/2025/teaching-pcp/index.typ"
-#include "articles/2024/tablet-and-mouse/index.typ"
-#include "articles/2024/predicting-life-expectancy/index.typ"
-#include "articles/2024/tomogram-datasets/index.typ"
-#include "articles/2024/principal-component-pursuit/index.typ"
-#include "articles/2024/visualize-voxels/index.typ"
+// Posts and redirects from their previous URLs.
+#for directory in (
+  "",
+  "2026/online-batch-selection/",
+  "2026/debuggers-lab/",
+  "2025/internship-3deo/",
+  "2025/internship-3deo-processing-report/",
+  "2025/internship-3deo-spot-modeling/",
+  "2025/internship-3deo-pose-graph/",
+  "2025/byu-acme-thoughts/",
+  "2025/teaching-pcp/",
+  "2024/tablet-and-mouse/",
+  "2024/predicting-life-expectancy/",
+  "2024/tomogram-datasets/",
+  "2024/principal-component-pursuit/",
+  "2024/visualize-voxels/",
+) {
+  let target = "posts/" + directory
+  include target + "index.typ"
+  document("articles/" + directory + "index.html", html.html(
+    html.head(
+      html.title[Page moved]
+      + html.meta(http-equiv: "refresh", content: "0; url=/" + target)
+    )
+    + html.body[This page moved to #link("/" + target)[its new address].]
+  ))
+}
 
 // Resume
 #include "resume/index.typ"
@@ -49,30 +61,30 @@
   #html.hr()
 
   == Featured Work
-  #article-link(
+  #post-link(
     <projects-2026-debuggers-lab>,
-    "articles/2026/debuggers-lab/imgs/thumb.png",
+    "posts/2026/debuggers-lab/imgs/thumb.png",
     [Teaching Debuggers in the Age of AI],
     [December 21, 2026],
     subtitle: [New curriculum for applied math majors about how to use Python debuggers.]
   )
 
-  #article-link(
+  #post-link(
     <posts-2026-online-batch-selection>,
-    "articles/2026/online-batch-selection/img/dataset-3-crop.png",
+    "posts/2026/online-batch-selection/img/dataset-3-crop.png",
     [Online Batch Selection (and Gradient Descent) for the Uninitiated], 
     [August 22, 2026],
     subtitle: [Motivations behind non-uniform sampling of training data in machine learning.]
   )
 
-  #article-link(
+  #post-link(
     <projects-2025-internship-3deo-pose-graph>,
-    "articles/2025/internship-3deo-pose-graph/imgs/thumb.png",
+    "posts/2025/internship-3deo-pose-graph/imgs/thumb.png",
     [Internship with 3DEO---Pose Graph Optimization],
     [September 13, 2025],
     subtitle: [Stitching point clouds together using a web of pairwise transformation estimations.]
   )
 
-  Read on in #link(<articles>)[Articles].
+  Read on in #link(<posts>)[Posts].
 
 ] <home>

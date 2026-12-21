@@ -1,6 +1,6 @@
 #import "../../../shared.typ": *
-#site-page("articles/2024/predicting-life-expectancy/index.html", tab-title: "Predicting future life expectancy in countries using present data")[
-  #article-title([Predicting future life expectancy in countries using present data], [December 17, 2024])
+#site-page("posts/2024/predicting-life-expectancy/index.html", tab-title: "Predicting future life expectancy in countries using present data")[
+  #post-title([Predicting future life expectancy in countries using present data], [December 17, 2024])
 
   #cover("imgs/cover.png", width: 75%)
 

@@ -1,6 +1,6 @@
 #import "../../../shared.typ": *
-#site-page("articles/2026/debuggers-lab/index.html", tab-title: "Teaching Debuggers in the Age of AI")[
-  #article-title([Teaching Debuggers in the Age of AI], [December 21, 2026])
+#site-page("posts/2026/debuggers-lab/index.html", tab-title: "Teaching Debuggers in the Age of AI")[
+  #post-title([Teaching Debuggers in the Age of AI], [December 21, 2026])
 
   #cover("imgs/thumb.png", width: 75%)
 

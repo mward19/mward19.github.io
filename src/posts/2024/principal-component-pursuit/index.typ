@@ -1,6 +1,6 @@
 #import "../../../shared.typ": *
-#site-page("articles/2024/principal-component-pursuit/index.html", tab-title: "Principal Component Pursuit")[
-  #article-title([Principal Component Pursuit], [November 13, 2024])
+#site-page("posts/2024/principal-component-pursuit/index.html", tab-title: "Principal Component Pursuit")[
+  #post-title([Principal Component Pursuit], [November 13, 2024])
 
   This project is hosted on #link("https://www.github.com/mward19/pcp")[GitHub].
 

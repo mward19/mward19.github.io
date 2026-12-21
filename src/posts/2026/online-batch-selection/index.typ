@@ -1,6 +1,6 @@
 #import "../../../shared.typ": *
-#site-page("articles/2026/online-batch-selection/index.html", tab-title: "Intro to Online Batch Selection")[
-  #article-title([Online Batch Selection (and Gradient Descent) for the Uninitiated], [August 22, 2026])
+#site-page("posts/2026/online-batch-selection/index.html", tab-title: "Intro to Online Batch Selection")[
+  #post-title([Online Batch Selection (and Gradient Descent) for the Uninitiated], [August 22, 2026])
 
   #cover("img/dataset-3.png")
 

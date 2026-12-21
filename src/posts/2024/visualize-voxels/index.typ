@@ -1,6 +1,6 @@
 #import "../../../shared.typ": *
-#site-page("articles/2024/visualize-voxels/index.html", tab-title: "visualize-voxels")[
-  #article-title([visualize-voxels], [November 13, 2024])
+#site-page("posts/2024/visualize-voxels/index.html", tab-title: "visualize-voxels")[
+  #post-title([visualize-voxels], [November 13, 2024])
 
   This project is hosted on #link("https://www.github.com/mward19/visualize_voxels")[GitHub].
 

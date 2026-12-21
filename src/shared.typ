@@ -5,7 +5,7 @@
 // Wraps content so that any "index.html"-suffixed href (as resolved by
 // Typst's bundle export for cross-document links) is rewritten into a
 // clean, directory-style URL, preserving any #fragment.
-// E.g. "articles/foo/index.html#bar" -> "articles/foo/#bar".
+// E.g. "posts/foo/index.html#bar" -> "posts/foo/#bar".
 #let strip-dot-html(body) = {
   show html.elem.where(tag: "a"): it => {
     let attrs = it.attrs
@@ -68,27 +68,27 @@
   html.div(class: "details-box-content", content)
 })
 
-#let article-link(path, thumbnail-path, title, date, subtitle: none) = html.div(class: "article-link",
+#let post-link(path, thumbnail-path, title, date, subtitle: none) = html.div(class: "post-link",
   link(path, html.div(style: "display: flex; gap: 1rem; align-items: center; margin-bottom: 1rem;", {
     html.img(src: thumbnail-path, style: "width: 8rem; height: 6rem; object-fit: cover; flex-shrink: 0;")
     html.div({
-      html.div(class: "article-link-title", title)
+      html.div(class: "post-link-title", title)
       if subtitle != none {
-        html.div(class: "article-subtitle", subtitle)
+        html.div(class: "post-subtitle", subtitle)
       }
-      html.div(class: "article-date", style: "font-size: 0.85em;", date)
+      html.div(class: "post-date", style: "font-size: 0.85em;", date)
     })
   }))
 )
 
-#let article-title(title, date, subtitle: none) = html.div(
-  class: "article-title",
+#let post-title(title, date, subtitle: none) = html.div(
+  class: "post-title",
   {
     html.elem("h1", title)
     if subtitle != none {
-      html.div(class: "article-subtitle", subtitle)
+      html.div(class: "post-subtitle", subtitle)
     }
-    html.div(class: "article-date", date)
+    html.div(class: "post-date", date)
   }
 )
 
@@ -112,7 +112,7 @@
 #let top-nav-bar = [
   #html.nav(class: "top-nav-bar")[
     - #link(<home>)[#site-icon *Matthew Ward*]
-    - #link(<articles>)[Articles]
+    - #link(<posts>)[Posts]
     - #link(<about-me>)[About]
     - #link(<resume>)[Resume]
   ]

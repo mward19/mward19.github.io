@@ -1,10 +1,10 @@
 #import "../../../shared.typ": *
-#site-page("articles/2025/internship-3deo-spot-modeling/index.html", tab-title: "3DEO Illumination Spot Modeling")[
-  #article-title([Internship with 3DEO---Illumination Spot Modeling], [September 13, 2025])
+#site-page("posts/2025/internship-3deo-spot-modeling/index.html", tab-title: "3DEO Illumination Spot Modeling")[
+  #post-title([Internship with 3DEO---Illumination Spot Modeling], [September 13, 2025])
 
   #cover("imgs/cover.png", width: 75%)
 
-  See #link("/articles/2025/internship-3deo/")[3DEO internship overview] and slides from my internship presentation on #link("https://github.com/mward19/3deo-internship-presentation/tree/master")[GitHub].
+  See #link("/posts/2025/internship-3deo/")[3DEO internship overview] and slides from my internship presentation on #link("https://github.com/mward19/3deo-internship-presentation/tree/master")[GitHub].
   #html.hr()
 
   = Illumination Spot Modeling

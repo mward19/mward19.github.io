@@ -1,10 +1,10 @@
 #import "../../../shared.typ": *
-#site-page("articles/2025/internship-3deo-pose-graph/index.html", tab-title: "3DEO Pose Graph Optimization")[
-  #article-title([Internship with 3DEO---Pose Graph Optimization], [September 13, 2025])
+#site-page("posts/2025/internship-3deo-pose-graph/index.html", tab-title: "3DEO Pose Graph Optimization")[
+  #post-title([Internship with 3DEO---Pose Graph Optimization], [September 13, 2025])
 
   #cover("imgs/cover.png", width: 75%)
 
-  See #link("/articles/2025/internship-3deo/")[3DEO internship overview], slides from my internship presentation on #link("https://github.com/mward19/3deo-internship-presentation/tree/master")[GitHub], and a relevant #link("https://robotics.caltech.edu/~jerma/research_papers/scan_matching_papers/milios_globally_consistent.pdf")[paper] by Lu and Milios.
+  See #link("/posts/2025/internship-3deo/")[3DEO internship overview], slides from my internship presentation on #link("https://github.com/mward19/3deo-internship-presentation/tree/master")[GitHub], and a relevant #link("https://robotics.caltech.edu/~jerma/research_papers/scan_matching_papers/milios_globally_consistent.pdf")[paper] by Lu and Milios.
 
   #html.hr()
   #set image(width: 100%)

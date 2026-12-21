@@ -1,6 +1,6 @@
 #import "../../../shared.typ": *
-#site-page("articles/2024/tablet-and-mouse/index.html", tab-title: "A cheaper alternative to tablets, and the mouse to rule them all")[
-  #article-title([A cheaper alternative to tablets, and the mouse to rule them all], [November 25, 2024])
+#site-page("posts/2024/tablet-and-mouse/index.html", tab-title: "A cheaper alternative to tablets, and the mouse to rule them all")[
+  #post-title([A cheaper alternative to tablets, and the mouse to rule them all], [November 25, 2024])
 
   #cover("imgs/cover.jpg")
 

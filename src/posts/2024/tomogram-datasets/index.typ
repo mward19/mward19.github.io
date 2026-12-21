@@ -1,6 +1,6 @@
 #import "../../../shared.typ": *
-#site-page("articles/2024/tomogram-datasets/index.html", tab-title: "tomogram-datasets")[
-  #article-title([tomogram-datasets], [November 13, 2024])
+#site-page("posts/2024/tomogram-datasets/index.html", tab-title: "tomogram-datasets")[
+  #post-title([tomogram-datasets], [November 13, 2024])
 
   #cover("imgs/cover.png", width: 75%)
 

@@ -1,6 +1,6 @@
 #import "../../../shared.typ": *
-#site-page("articles/2025/teaching-pcp/index.html", tab-title: "Teaching Principal Component Pursuit in a computational physics class")[
-  #article-title([Teaching Principal Component Pursuit in a computational physics class], [February 25, 2025])
+#site-page("posts/2025/teaching-pcp/index.html", tab-title: "Teaching Principal Component Pursuit in a computational physics class")[
+  #post-title([Teaching Principal Component Pursuit in a computational physics class], [February 25, 2025])
 
   #cover("imgs/cover_orig.png")
 
@@ -8,7 +8,7 @@
 
   #let bm(it) = $upright(bold(it))$
 
-  A few months back I dove into a book on making sense of complex data with simple models as a part of my research (#link("https://book-wright-ma.github.io/")[High-Dimensional Data Analysis with Low-Dimensional Models, by Wright and Ma]). I learned about and implemented #link("/articles/2024/principal-component-pursuit/")[a fun demo of Principal Component Pursuit (PCP)]. My advisor loved it! We played with feeding the algorithm different kinds of simulated data, and wondered about how we might apply such an idea to better understand 3D tomograms.
+  A few months back I dove into a book on making sense of complex data with simple models as a part of my research (#link("https://book-wright-ma.github.io/")[High-Dimensional Data Analysis with Low-Dimensional Models, by Wright and Ma]). I learned about and implemented #link("/posts/2024/principal-component-pursuit/")[a fun demo of Principal Component Pursuit (PCP)]. My advisor loved it! We played with feeding the algorithm different kinds of simulated data, and wondered about how we might apply such an idea to better understand 3D tomograms.
 
   Recently my advisor was out of town. He's currently introducing a new class on scientific computing (Computational Physics, PHSCS 530) here at BYU. I was surprised when he asked me to fill in for him, teaching about my Principal Component Pursuit project!
 
