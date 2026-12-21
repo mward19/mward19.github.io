@@ -54,7 +54,7 @@
     "articles/2026/debuggers-lab/imgs/thumb.png",
     [Teaching Debuggers in the Age of AI],
     [December 21, 2026],
-    subtitle: [New curriculum for math majors about how to use Python debuggers.]
+    subtitle: [New curriculum for applied math majors about how to use Python debuggers.]
   )
 
   #article-link(
