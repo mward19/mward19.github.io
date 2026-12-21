@@ -160,34 +160,34 @@ details.details-box[open] summary {
   margin-bottom: 0.5em;
 }
 
-div.article-link {
+div.post-link {
   font-family: 'Libertinus Serif';
 }
-.article-link-title {
+.post-link-title {
   font-weight: 600;
 }
 
-div.article-link a {
+div.post-link a {
   text-decoration: none;
   color: var(--text);
 }
 
-div.article-link a:hover {
+div.post-link a:hover {
   text-decoration: underline;
   color: var(--primary);
 }
 
-.article-subtitle {
+.post-subtitle {
   color: var(--text-dark);
   font-style: italic;
   font-size: 1.0rem;
 }
 
-.article-date {
+.post-date {
   color: var(--text-light);
 }
 
-.article-title .article-date {
+.post-title .post-date {
   font-style: italic;
   margin-top: -1rem;
   margin-bottom: 1.5rem;
