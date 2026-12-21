@@ -5,7 +5,7 @@
 // Wraps content so that any "index.html"-suffixed href (as resolved by
 // Typst's bundle export for cross-document links) is rewritten into a
 // clean, directory-style URL, preserving any #fragment.
-// E.g. "posts/foo/index.html#bar" -> "posts/foo/#bar".
+// E.g. "articles/foo/index.html#bar" -> "articles/foo/#bar".
 #let strip-dot-html(body) = {
   show html.elem.where(tag: "a"): it => {
     let attrs = it.attrs
@@ -113,8 +113,7 @@
   #html.nav(class: "top-nav-bar")[
     - #link(<home>)[#site-icon *Matthew Ward*]
     - #link(<about-me>)[About]
-    - #link("/posts/")[Posts]
-    - #link("/projects/")[Projects]
+    - #link("/articles/")[Articles]
   ]
 ]
 #let header = {
