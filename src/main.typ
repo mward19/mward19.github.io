@@ -14,6 +14,7 @@
 
 // Projects
 #include "projects/index.typ"
+#include "projects/2026/debuggers-lab/index.typ"
 #include "projects/2025/internship-3deo-processing-report/index.typ"
 #include "projects/2025/internship-3deo-spot-modeling/index.typ"
 #include "projects/2025/internship-3deo-pose-graph/index.typ"
@@ -41,8 +42,8 @@
     )
 
     *Matthew M. Ward* \
-    Applied Mathematics student at Brigham Young University \
-    #small-text[_Interested in optimization, machine learning, computer vision, typesetting, etc. Learn more about me #link(<about-me>)[here]._]
+    Mathematics Master's student at Brigham Young University \
+    #small-text[_Interested in optimization, machine learning, computer vision, typesetting, music. Learn more about me #link(<about-me>)[here]._]
   ]
 
   #html.hr()

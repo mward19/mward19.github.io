@@ -3,11 +3,19 @@
   = Projects
 
   #article-link(
+    <projects-2026-debuggers-lab>,
+    "2026/debuggers-lab/imgs/thumb.png",
+    [Teaching Debuggers in the Age of AI],
+    [December 21, 2026],
+    subtitle: [New curriculum for math majors about how to use Python debuggers.]
+  )
+
+  #article-link(
     <projects-2025-internship-3deo-processing-report>,
     "2025/internship-3deo-processing-report/imgs/thumb.png",
     [Internship with 3DEO---Processing Performance Report],
     [September 13, 2025],
-    // subtitle: [A PDF report summarizing a long processing pipeline. Raw logs → JSON → LaTeX → PDF.]
+    subtitle: [Software for generating a PDF report summarizing a long data processing pipeline.]
   )
 
   #article-link(
@@ -15,14 +23,15 @@
     "2025/internship-3deo-spot-modeling/imgs/thumb.png",
     [Internship with 3DEO---Illumination Spot Modeling],
     [September 13, 2025],
-    // subtitle: []
+    subtitle: [Modeling a laser illumination spot as a truncated Gaussian distribution.]
   )
 
   #article-link(
     <projects-2025-internship-3deo-pose-graph>,
     "2025/internship-3deo-pose-graph/imgs/thumb.png",
     [Internship with 3DEO---Pose Graph Optimization],
-    [September 13, 2025]
+    [September 13, 2025],
+    subtitle: [Stitching point clouds together using a web of pairwise transformation estimations.]
   )
 
   #article-link(

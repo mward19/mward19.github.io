@@ -1,6 +1,6 @@
 /* Define primary site colors */
 :root {
-  --primary: #0db629;
+  --primary: #0d72b6;
   --primary-black: color-mix(in srgb, var(--primary) 25%, black);
   --primary-dark: color-mix(in srgb, var(--primary) 50%, black);
   --primary-light: color-mix(in srgb, var(--primary) 30%, white);
@@ -174,8 +174,9 @@ div.article-link a:hover {
 }
 
 .article-subtitle {
-  color: var(--text-light);
-  font-size: 1.1rem;
+  color: var(--text-dark);
+  font-style: italic;
+  font-size: 1.0rem;
 }
 
 .article-date {

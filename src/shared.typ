@@ -1,4 +1,4 @@
-#let site-icon = html.img(alt: "Headshot of Matthew Ward", style: "height: 2.5rem; width: 2.5rem;", src: "/_assets/headshot.jpg")
+#let site-icon = html.img(alt: "Headshot of Matthew Ward", style: "height: 2.5rem; width: 2.5rem;", src: "/_assets/headshot-small.png")
 
 // Utility functions
 
@@ -32,8 +32,8 @@
   body
 }
 
-#let small-img(src, caption: none, alt: "", width: 100%) = {
-  html.div(style: "max-width: 20rem; margin: 0 auto; text-align: center;", {
+#let small-img(src, caption: none, alt: "", max-width-em: 20, width: 100%) = {
+  html.div(style: "max-width: " + str(max-width-em) + "rem; margin: 0 auto; text-align: center;", {
     html.img(src: src, alt: alt, style: "width: max(" + str(width / 1%) + "%, 10rem);")
     html.div(class: "caption-text", style: "width: 100%; text-align: center;", caption)
   })
