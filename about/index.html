@@ -195,10 +195,13 @@ nav.top-nav-bar {
   margin: 0 calc(-1 * var(--margin-right)) 0 calc(-1 * var(--margin-left));
   padding: 5px var(--margin-right) 5px var(--margin-left);
   font-family: 'Libertinus Serif';
+  overflow-x: auto;
+  white-space: nowrap;
 }
 
 nav.top-nav-bar ul {
   display: flex;
+  width: max-content;
   align-items: center;
   gap: 1rem;
   list-style: none;
@@ -226,6 +229,7 @@ nav.top-nav-bar * {
 
 nav.top-nav-bar li {
   display: block;
+  flex: none;
 }
 /* 
 main {
@@ -362,6 +366,7 @@ footer a:hover {
   :root {
     --margin-left: 1.5em;
     --margin-right: 1.5em;
-    --body-width: calc(100vw - var(--margin-left) - var(--margin-right))
+    --body-width: calc(100% - var(--margin-left) - var(--margin-right))
   }
-}</style><link rel="icon" type="image/x-icon" href="/_assets/favicon/favicon.ico"><link rel="icon" type="image/png" sizes="16x16" href="/_assets/favicon/favicon-16x16.png"><link rel="icon" type="image/png" sizes="32x32" href="/_assets/favicon/favicon-32x32.png"><link rel="icon" type="image/png" sizes="48x48" href="/_assets/favicon/favicon-48x48.png"><link rel="icon" type="image/png" sizes="192x192" href="/_assets/favicon/android-chrome-192x192.png"><link rel="icon" type="image/png" sizes="512x512" href="/_assets/favicon/android-chrome-512x512.png"><link rel="apple-touch-icon" href="/_assets/favicon/apple-touch-icon.png"><nav class="top-nav-bar"><ul><li><a href="../" data-href-stripped="true"><img style="height: 2.5rem; width: 2.5rem;" src="/_assets/headshot-small.png"> <strong>Matthew Ward</strong></a></li><li><a href="../articles/" data-href-stripped="true">Articles</a></li><li><a href="#" data-href-stripped="true">About</a></li><li><a href="../resume/" data-href-stripped="true">Resume</a></li></ul></nav><main><div class="article-title"><h1>About Me</h1><div class="article-date">Last updated on December 16, 2026</div></div><p>I’m Matthew Ward, a Master’s student in mathematics at Brigham Young University. Advised by Dr. Kevin Miller, I study theory and algorithms for data-efficient machine learning. I am a recent graduate of the <a href="https://acme.byu.edu/" data-href-stripped="true">Applied and Computational Mathematics Emphasis (ACME)</a> program at BYU.</p><p>I was previously a data engineer intern working on Geiger-mode lidar at <a href="https://3deolidar.com/" data-href-stripped="true">3DEO, Inc.</a> and a member of the <a href="https://byu-biophysics.github.io/" data-href-stripped="true">BYU Biophysics Group</a>. In both positions I gained significant experience working with 3-dimensional image data.</p><div style="max-width: 20rem; margin: 0 auto; text-align: center;"><img src="imgs/us.jpg" alt style="width: max(100%, 10rem);"><div class="caption-text" style="width: 100%; text-align: center;"><em>Me and my wife Grace</em></div></div><p>When I’m not working, I like to sing Grace songs at the piano and play the pipe organ at my local church.</p></main><footer>© 2026 Matthew Ward — <a href="https://typst.app/home/" data-href-stripped="true">Typst 0.15</a></footer></body></html>
+}
+</style><link rel="icon" type="image/x-icon" href="/_assets/favicon/favicon.ico"><link rel="icon" type="image/png" sizes="16x16" href="/_assets/favicon/favicon-16x16.png"><link rel="icon" type="image/png" sizes="32x32" href="/_assets/favicon/favicon-32x32.png"><link rel="icon" type="image/png" sizes="48x48" href="/_assets/favicon/favicon-48x48.png"><link rel="icon" type="image/png" sizes="192x192" href="/_assets/favicon/android-chrome-192x192.png"><link rel="icon" type="image/png" sizes="512x512" href="/_assets/favicon/android-chrome-512x512.png"><link rel="apple-touch-icon" href="/_assets/favicon/apple-touch-icon.png"><nav class="top-nav-bar"><ul><li><a href="../" data-href-stripped="true"><img style="height: 2.5rem; width: 2.5rem;" src="/_assets/headshot-small.png"> <strong>Matthew Ward</strong></a></li><li><a href="../articles/" data-href-stripped="true">Articles</a></li><li><a href="#" data-href-stripped="true">About</a></li><li><a href="../resume/" data-href-stripped="true">Resume</a></li></ul></nav><main><div class="article-title"><h1>About Me</h1><div class="article-date">Last updated on December 16, 2026</div></div><p>I’m Matthew Ward, a Master’s student in mathematics at Brigham Young University. Advised by Dr. Kevin Miller, I study theory and algorithms for data-efficient machine learning. I am a recent graduate of the <a href="https://acme.byu.edu/" data-href-stripped="true">Applied and Computational Mathematics Emphasis (ACME)</a> program at BYU.</p><p>I was previously a data engineer intern working on Geiger-mode lidar at <a href="https://3deolidar.com/" data-href-stripped="true">3DEO, Inc.</a> and a member of the <a href="https://byu-biophysics.github.io/" data-href-stripped="true">BYU Biophysics Group</a>. In both positions I gained significant experience working with 3-dimensional image data.</p><div style="max-width: 20rem; margin: 0 auto; text-align: center;"><img src="imgs/us.jpg" alt style="width: max(100%, 10rem);"><div class="caption-text" style="width: 100%; text-align: center;"><em>Me and my wife Grace</em></div></div><p>When I’m not working, I like to sing Grace songs at the piano and play the pipe organ at my local church.</p></main><footer>© 2026 Matthew Ward — <a href="https://typst.app/home/" data-href-stripped="true">Typst 0.15</a></footer></body></html>
